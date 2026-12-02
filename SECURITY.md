@@ -6,9 +6,9 @@ This security policy applies to public projects under [Basetenlabs](https://www.
 
 **Please don't report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
-Github Private Vulnerability Reporting (PVR) is enabled for all public repos, please report public repo security findings via that mechanism. 
+Github Private Vulnerability Reporting (PVR) is enabled for all public repos that aren't forks, please report security findings in those repos via that mechanism. 
 
-For anything else, you can report via our standard reporting mechanism at https://www.baseten.co/.well-known/security.txt.
+For forks and anything else, you can report via our standard reporting mechanism at https://www.baseten.co/.well-known/security.txt.
 
 ## Our vulnerability disclosure policy
 
